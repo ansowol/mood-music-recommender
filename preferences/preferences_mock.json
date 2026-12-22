@@ -1,0 +1,198 @@
+
+[
+    {
+        "query_id": 1,
+        "text": "Calm music for studying",
+        "features": {
+            "danceability": null,
+            "energy": 0.2,
+            "valence": null,
+            "acousticness": 0.8,
+            "instrumentalness": 0.9,
+            "loudness": -18,
+            "tempo": 75
+        }
+    },
+    {
+        "query_id": 2,
+        "text": "Energetic music for working out",
+        "features": {
+            "danceability": 0.8,
+            "energy": 0.9,
+            "valence": null,
+            "acousticness": null,
+            "instrumentalness": null,
+            "loudness": -5,
+            "tempo": 140
+        }
+    },
+    {
+        "query_id": 3,
+        "text": "Happy and upbeat music",
+        "features": {
+            "danceability": 0.8,
+            "energy": 0.8,
+            "valence": 0.9,
+            "acousticness": null,
+            "instrumentalness": null,
+            "loudness": null,
+            "tempo": 125
+        }
+    },
+    {
+        "query_id": 4,
+        "text": "Sad music for a rainy evening",
+        "features": {
+            "danceability": null,
+            "energy": 0.3,
+            "valence": 0.1,
+            "acousticness": 0.7,
+            "instrumentalness": null,
+            "loudness": null,
+            "tempo": 80
+        }
+    },
+    {
+        "query_id": 5,
+        "text": "Relaxing music for falling asleep",
+        "features": {
+            "danceability": null,
+            "energy": 0.1,
+            "valence": null,
+            "acousticness": 0.9,
+            "instrumentalness": 0.8,
+            "loudness": -25,
+            "tempo": 60
+        }
+    },
+    {
+        "query_id": 6,
+        "text": "Dance music for a party",
+        "features": {
+            "danceability": 0.95,
+            "energy": 0.9,
+            "valence": 0.8,
+            "acousticness": 0.1,
+            "instrumentalness": null,
+            "loudness": -5,
+            "tempo": 128
+        }
+    },
+    {
+        "query_id": 7,
+        "text": "Acoustic music for a quiet morning",
+        "features": {
+            "danceability": null,
+            "energy": 0.3,
+            "valence": 0.6,
+            "acousticness": 0.95,
+            "instrumentalness": null,
+            "loudness": -15,
+            "tempo": null
+        }
+    },
+    {
+        "query_id": 8,
+        "text": "Instrumental music for deep focus",
+        "features": {
+            "danceability": null,
+            "energy": 0.3,
+            "valence": null,
+            "acousticness": null,
+            "instrumentalness": 0.95,
+            "loudness": -18,
+            "tempo": null
+        }
+    },
+    {
+        "query_id": 9,
+        "text": "Intense music for running",
+        "features": {
+            "danceability": null,
+            "energy": 0.95,
+            "valence": null,
+            "acousticness": null,
+            "instrumentalness": null,
+            "loudness": -4,
+            "tempo": 165
+        }
+    },
+    {
+        "query_id": 10,
+        "text": "Cheerful music for a road trip",
+        "features": {
+            "danceability": 0.7,
+            "energy": 0.7,
+            "valence": 0.9,
+            "acousticness": null,
+            "instrumentalness": null,
+            "loudness": null,
+            "tempo": 120
+        }
+    },
+    {
+        "query_id": 11,
+        "text": "Slow and melancholic music",
+        "features": {
+            "danceability": null,
+            "energy": 0.2,
+            "valence": 0.15,
+            "acousticness": null,
+            "instrumentalness": null,
+            "loudness": null,
+            "tempo": 65
+        }
+    },
+    {
+        "query_id": 12,
+        "text": "Peaceful music for meditation",
+        "features": {
+            "danceability": null,
+            "energy": 0.1,
+            "valence": null,
+            "acousticness": 0.8,
+            "instrumentalness": 0.95,
+            "loudness": -25,
+            "tempo": null
+        }
+    },
+    {
+        "query_id": 13,
+        "text": "Energetic but not overly loud music",
+        "features": {
+            "danceability": null,
+            "energy": 0.85,
+            "valence": null,
+            "acousticness": null,
+            "instrumentalness": null,
+            "loudness": -15,
+            "tempo": null
+        }
+    },
+    {
+        "query_id": 14,
+        "text": "Upbeat acoustic music",
+        "features": {
+            "danceability": null,
+            "energy": 0.7,
+            "valence": 0.8,
+            "acousticness": 0.9,
+            "instrumentalness": null,
+            "loudness": null,
+            "tempo": null
+        }
+    },
+    {
+        "query_id": 15,
+        "text": "Fast instrumental music",
+        "features": {
+            "danceability": null,
+            "energy": null,
+            "valence": null,
+            "acousticness": null,
+            "instrumentalness": 0.95,
+            "loudness": null,
+            "tempo": 160
+        }
+    }
+]
