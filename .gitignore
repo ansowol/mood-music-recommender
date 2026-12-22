@@ -1,0 +1,31 @@
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Datasets
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Model checkpoints
+models/*
+!models/.gitkeep
+
+# Training logs
+logs/
+runs/
